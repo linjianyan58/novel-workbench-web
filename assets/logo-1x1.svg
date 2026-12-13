@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="paperBg" cx="35%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="60%" stop-color="#F6F1E6"/>
+      <stop offset="100%" stop-color="#ECE4D5"/>
+    </radialGradient>
+    <linearGradient id="inkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#274978"/>
+      <stop offset="100%" stop-color="#17243A"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFB460"/>
+      <stop offset="100%" stop-color="#B5832D"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B4C7E" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#2B4C7E" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#1C2C47" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1B263B" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Warm rice-paper square canvas -->
+  <rect width="1024" height="1024" fill="url(#paperBg)"/>
+
+  <!-- Subtle editorial inner frame -->
+  <rect x="52" y="52" width="920" height="920" rx="180" fill="none" stroke="#1E2C44" stroke-opacity="0.08" stroke-width="3"/>
+
+  <!-- Translucent ink-blue timeline ribbon rising from the book -->
+  <path d="M512 620 C465 500, 560 400, 488 260 C462 210, 495 160, 526 142 C505 202, 578 270, 548 395 C528 475, 520 555, 512 620 Z" fill="url(#ribbonGrad)"/>
+
+  <!-- Delicate timeline threads & character-relation nodes -->
+  <g stroke="#274978" stroke-linecap="round" fill="none">
+    <line x1="340" y1="530" x2="340" y2="338" stroke-width="4" stroke-opacity="0.45"/>
+    <line x1="388" y1="560" x2="388" y2="412" stroke-width="3.5" stroke-dasharray="4 10" stroke-opacity="0.45"/>
+    <path d="M598 338 L664 268 L724 316 L652 380 Z" stroke-width="3.5" stroke-opacity="0.45"/>
+    <path d="M560 462 C615 438, 642 414, 652 380" stroke-width="3.5" stroke-opacity="0.45"/>
+  </g>
+  <circle cx="340" cy="338" r="10" fill="#1C2D4A"/>
+  <circle cx="340" cy="300" r="5" fill="#274978" fill-opacity="0.55"/>
+  <circle cx="388" cy="412" r="7" fill="#C89842"/>
+  <circle cx="664" cy="268" r="14" fill="url(#inkGrad)"/>
+  <circle cx="598" cy="338" r="11" fill="#FBF8F1" stroke="#274978" stroke-width="5"/>
+  <circle cx="724" cy="316" r="13" fill="url(#goldGrad)"/>
+  <circle cx="652" cy="380" r="9" fill="#274978"/>
+
+  <!-- Open literary manuscript book -->
+  <g filter="url(#softShadow)">
+    <!-- Book cover base -->
+    <path d="M214 664 L496 720 C506 722, 518 722, 528 720 L810 664 C824 661, 830 676, 818 686 L532 762 C518 766, 506 766, 492 762 L206 686 C194 676, 200 661, 214 664 Z" fill="url(#inkGrad)"/>
+
+    <!-- Left pages -->
+    <path d="M234 590 C320 564, 428 574, 512 624 L512 722 C428 674, 320 664, 224 680 Z" fill="#FCF9F2" stroke="#1C2C47" stroke-width="6" stroke-linejoin="round"/>
+    <!-- Right pages -->
+    <path d="M790 590 C704 564, 596 574, 512 624 L512 722 C596 674, 704 664, 800 680 Z" fill="#F8F3E8" stroke="#1C2C47" stroke-width="6" stroke-linejoin="round"/>
+
+    <!-- Subtle page lines -->
+    <g stroke="#274978" stroke-opacity="0.24" stroke-width="4" stroke-linecap="round">
+      <path d="M276 616 C348 602, 418 610, 474 638" fill="none"/>
+      <path d="M270 642 C344 628, 416 636, 474 664" fill="none"/>
+      <path d="M748 616 C676 602, 606 610, 550 638" fill="none"/>
+      <path d="M754 642 C680 628, 608 636, 550 664" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Centered fountain pen nib rising cleanly from the book spine -->
+  <g filter="url(#softShadow)">
+    <path d="M512 224 L578 394 L544 522 L480 522 L446 394 Z" fill="url(#inkGrad)"/>
+    <!-- Gold collar -->
+    <rect x="476" y="518" width="72" height="22" rx="7" fill="url(#goldGrad)"/>
+    <!-- Nib slit and breather hole -->
+    <line x1="512" y1="230" x2="512" y2="376" stroke="#F8F4EB" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="512" cy="388" r="14" fill="#F8F4EB"/>
+    <circle cx="512" cy="388" r="6" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Subtle gold spark above nib tip -->
+  <path d="M512 152 L520 176 L544 184 L520 192 L512 216 L504 192 L480 184 L504 176 Z" fill="url(#goldGrad)"/>
+</svg>

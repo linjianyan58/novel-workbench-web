@@ -1,0 +1,27 @@
+# Runtime & local databases
+/data/
+/.runtime/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+output/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# OS & logs
+.DS_Store
+*.log
+*.bak

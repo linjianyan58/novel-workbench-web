@@ -1,0 +1,12 @@
+{
+  "name": "novel-workbench-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "check": "node --check server.mjs && node --check model.mjs && node --check story.mjs && node --check public/app.js"
+  }
+}
